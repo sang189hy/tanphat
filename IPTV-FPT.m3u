@@ -29,11 +29,11 @@ https://freem3u.xyz/api/live/play.m3u8?vid=9951
 
 #-----------------------KÊNH HTV-------------------------------#
 
-#EXTINF:-1 tvg-logo="https://vn.xemtv.net/image/htv1.png" group-title="KÊNH HTV",HTV1
+#EXTINF:-1 tvg-logo="https://static.vieon.vn/vieplay-image/avatar/2020/12/15/yxyqf42p_htv1.png" group-title="KÊNH HTV",HTV1
 https://1011154949.vnns.net/CDN-FPT/HTV1-SD-ABR/HTV-ABR/HTV1-SD-720p/chunks.m3u8
-#EXTINF:-1 tvg-logo="https://vn.xemtv.net/image/htv2.png" group-title="KÊNH HTV",HTV2
+#EXTINF:-1 tvg-logo="https://i.ibb.co/DDprm2Dm/khichtv-logo-HTV2-HD.webp" group-title="KÊNH HTV",HTV2
 https://livecdn-vthcm-bp.vieon.vn/b1ab21bea8a0af87369add38969f940b/1798116117000/livetv/group-04/84e39f2158e950a0d63d783260f7ea75/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://vn.xemtv.net/image/htv3.png" group-title="KÊNH HTV",HTV3
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SwNnCDM/htv3-tong-hop.jpg" group-title="KÊNH HTV",HTV3
 https://dethich.pw/htv3/index.m3u8
 #EXTINF:-1 tvg-logo="https://vn.xemtv.net/image/htv4.png" group-title="KÊNH HTV",HTV4
 https://1011154949.vnns.net/CDN-FPT/HTV4-SD-ABR/playlist.m3u8
