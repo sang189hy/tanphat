@@ -30,20 +30,22 @@ https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv5tn/master.m3u8
 
 #-----------------------KÊNH HTV-------------------------------#
 
-#EXTINF:-1 tvg-logo="https://vn.xemtv.net/image/htv1.png" group-title="KÊNH HTV",HTV1
-https://freem3u.xyz/api/live/play.m3u8?vid=190
-#EXTINF:-1 tvg-logo="https://vn.xemtv.net/image/htv2.png" group-title="KÊNH HTV",HTV2
-https://freem3u.xyz/api/live/play.m3u8?vid=191
-#EXTINF:-1 tvg-logo="https://vn.xemtv.net/image/htv3.png" group-title="KÊNH HTV",HTV3
+#EXTINF:-1 tvg-logo="https://i.ibb.co/dfGZxST/cchtv1.webp" group-title="KÊNH HTV",HTV1
+https://1011154949.vnns.net/CDN-FPT/HTV1-SD-ABR/HTV-ABR/HTV1-SD-720p/chunks.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Yc3cmAi.png" group-title="KÊNH HTV",HTV2
+https://livecdn-vthcm-bp.vieon.vn/b1ab21bea8a0af87369add38969f940b/1798116117000/livetv/group-04/84e39f2158e950a0d63d783260f7ea75/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/8rWVRBf/cchtv3.webp" group-title="KÊNH HTV",HTV3
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0=194
 https://dethich.pw/htv3/index.m3u8
-#EXTINF:-1 tvg-logo="https://vn.xemtv.net/image/htv4.png" group-title="KÊNH HTV",HTV4
-https://freem3u.xyz/api/live/play.m3u8?vid=9
+#EXTINF:-1 tvg-logo="https://i.ibb.co/cw0Jym1/cchtvkey.webp" group-title="KÊNH HTV",HTV4
+https://1011154949.vnns.net/CDN-FPT/HTV4-SD-ABR/playlist.m3u8
 #EXTINF:-1 tvg-id="htv5" group-title="KÊNH HTV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c3/HTV5_Bchannel.png", HTV5 - B Channel
 https://dethich.pw/htv5/index.m3u8
-#EXTINF:-1 tvg-logo="https://vn.xemtv.net/image/htv7.png" group-title="KÊNH HTV",HTV7
-https://freem3u.xyz/api/live/play.m3u8?vid=193
-#EXTINF:-1 tvg-logo="https://vn.xemtv.net/image/htv9.png" group-title="KÊNH HTV",HTV9
-https://freem3u.xyz/api/live/play.m3u8?vid=194
+#EXTINF:-1 tvg-logo="https://i.ibb.co/bX1LD0H/cchtv7.webp" group-title="KÊNH HTV",HTV7
+https://dethich.pw/htv7/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/j6BCF0M/cchtv9.webp" group-title="KÊNH HTV",HTV9
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0=194
+https://livecdn-vthcm-bp.vieon.vn/aebc197416af30ee638c7a36fb548a63/1798203331000/livetv/group-04/6d8dfd97165650a8935c57262d9be67f/tracks-v1/index.fmp4.m3u8
 #EXTINF:-1 tvg-logo="https://img-ali1.tv360.vn/image1/2023/04/03/16/1680514594557/ab2557f0b015_640_360.png" group-title="KÊNH HTV",HTV Thể Thao
 https://1011154949.vnns.net/CDN-FPT02/HTV-THETHAO-HD-1080p/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://img-ali1.tv360.vn/image1/2020/12/25/08/1608860643587/bb01290ccde1_640_360.png" group-title="KÊNH HTV",HTVC Du Lịch và Cuộc Sống
@@ -51,8 +53,10 @@ https://dethich.pw/htvcdulich/index.m3u8
 #EXTINF:-1 tvg-logo="https://img-ali1.tv360.vn/image1/2020_09_23/160082347056/e8ce9503d96a_640_360.png" group-title="KÊNH HTV",HTVC Gia Đình
 https://dethich.pw/htvcgiadinh/index.m3u8
 #EXTINF:-1 tvg-logo="https://img-ali1.tv360.vn/image1/2021/07/01/15/1625129239161/48401c7a9ce3_640_360.png" group-title="KÊNH HTV",HTVC Phim
-https://freem3u.xyz/api/live/play.m3u8?vid=15
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0=194
+https://livecdn-vthcm-bp.vieon.vn/3c74da5436f0dee7e11680ec0b4a61ca/1798204000000/livetv/group-04/59b0a6687f2273069f2dfb0fecb9e03d/tracks-v1/index.fmp4.m3u8
 #EXTINF:-1 tvg-logo="https://img-ali1.tv360.vn/image1/2020_09_23/1600823432136/86f5cc6afcf6_640_360.png" group-title="KÊNH HTV",HTVC Phụ Nữ
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 https://dethich.pw/htvcphunu/index.m3u8
 #EXTINF:-1 tvg-logo="https://img-ali1.tv360.vn/image1/2020/12/25/10/160886616399/c002b68d052e_640_360.png" group-title="KÊNH HTV",HTVC Plus
 https://dethich.pw/htvcplus/index.m3u8
@@ -60,16 +64,17 @@ https://dethich.pw/htvcplus/index.m3u8
 https://dethich.pw/htvcthuanviet/index.m3u8
 
 #-----------------------Kênh Vĩnh Long-------------------------------#
-#EXTINF:-1 group-title="Kênh Vĩnh Long" tvg-id="THVL1"tvg-logo="https://gitlab.com/nguyenthiquynhnga1902/app/-/raw/main/icon/vl1.png",THVL1
-https://freem3u.xyz/api/live/play.m3u8?vid=25
-#EXTINF:-1 group-title="Kênh Vĩnh Long" tvg-id="THVL2" tvg-logo="https://freem3u.xyz/static/images/diaphuong/vinhlong2.png",THVL2
-https://freem3u.xyz/api/live/play.m3u8?vid=26
-#EXTINF:-1 group-title="Kênh Vĩnh Long" tvg-id="THVL3" tvg-logo="https://gitlab.com/nguyenthiquynhnga1902/app/-/raw/main/icon/vl3.png",THVL3
-https://freem3u.xyz/api/live/play.m3u8?vid=219
-#EXTINF:-1 group-title="Kênh Vĩnh Long" tvg-id="THVL4" tvg-logo="https://freem3u.xyz/static/images/diaphuong/vinhlong4.png",THVL4
-https://freem3u.xyz/api/live/play.m3u8?vid=220
-#EXTINF:-1 group-title="Kênh Vĩnh Long" tvg-id="THVL5" tvg-logo="https://freem3u.xyz/static/images/diaphuong/vinhlong5.png",THVL5
-https://freem3u.xyz/api/live/play.m3u8?vid=91
+
+#EXTINF:-1 group-title="Kênh Vĩnh Long" tvg-logo="https://gitlab.com/nguyenthiquynhnga1902/app/-/raw/main/icon/vl1.png",Vĩnh Long 1
+https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/dp-vinhlong1tv/playlist_720p.m3u8
+#EXTINF:-1 group-title="Kênh Vĩnh Long" tvg-id="THVL2" tvg-logo="https://freem3u.xyz/static/images/diaphuong/vinhlong2.png",Vĩnh Long 2
+https://dethich.pw/thvl2/index.m3u8
+#EXTINF:-1 group-title="Kênh Vĩnh Long" tvg-logo="https://gitlab.com/nguyenthiquynhnga1902/app/-/raw/main/icon/vl3.png",Vĩnh Long 3
+https://dethich.pw/thvl3/index.m3u8
+#EXTINF:-1 group-title="Kênh Vĩnh Long" tvg-id="THVL4" tvg-logo="https://freem3u.xyz/static/images/diaphuong/vinhlong4.png",Vĩnh Long 4
+https://dethich.pw/thvl4/index.m3u8
+#EXTINF:-1 group-title="Kênh Vĩnh Long" tvg-id="THVL5" tvg-logo="https://freem3u.xyz/static/images/diaphuong/vinhlong5.png",Vĩnh Long 5
+https://livecdn-vthcm-bp.vieon.vn/651a294c6479565d1d5f0ceaddf1e333/1798115970000/livetv/group-01/4613aed1b1174347f0c42c2296b893da/playlist.m3u8
 
 #-----------------------ĐỊA PHƯƠNG-------------------------------#
 
