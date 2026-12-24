@@ -52,7 +52,7 @@ https://dethich.pw/htvcdulich/index.m3u8
 https://dethich.pw/htvcgiadinh/index.m3u8
 #EXTINF:-1 tvg-logo="https://img-ali1.tv360.vn/image1/2021/07/01/15/1625129239161/48401c7a9ce3_640_360.png" group-title="KÊNH HTV",HTVC Phim
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0=194
-https://livecdn-vthcm-bp.vieon.vn/d64e9ac70bac277d6211cb063fa2d42b/1798203588000/livetv/group-04/59b0a6687f2273069f2dfb0fecb9e03d/tracks-v1/index.fmp4.m3u8
+https://livecdn-vthcm-bp.vieon.vn/3c74da5436f0dee7e11680ec0b4a61ca/1798204000000/livetv/group-04/59b0a6687f2273069f2dfb0fecb9e03d/tracks-v1/index.fmp4.m3u8
 #EXTINF:-1 tvg-logo="https://img-ali1.tv360.vn/image1/2020_09_23/1600823432136/86f5cc6afcf6_640_360.png" group-title="KÊNH HTV",HTVC Phụ Nữ
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 https://dethich.pw/htvcphunu/index.m3u8
