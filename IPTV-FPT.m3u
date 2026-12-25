@@ -35,7 +35,7 @@ https://1011154949.vnns.net/CDN-FPT/HTV1-SD-ABR/HTV-ABR/HTV1-SD-720p/chunks.m3u8
 https://livecdn-vthcm-bp.vieon.vn/b1ab21bea8a0af87369add38969f940b/1798116117000/livetv/group-04/84e39f2158e950a0d63d783260f7ea75/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/8rWVRBf/cchtv3.webp" group-title="KÊNH HTV",HTV3
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0=194
-https://livecdn-vthcm-bp.vieon.vn/202d37f749919b199e554c275de6bed7/1798278265000/livetv/group-05/96f1e40fdc011502d396c2eb0c3d9627/tracks-v1/index.fmp4.m3u8
+https://livecdn-vthcm-bp.vieon.vn/a5a2268de477c2193771d9c2698fa4fa/1798278607000/livetv/group-05/96f1e40fdc011502d396c2eb0c3d9627/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/cw0Jym1/cchtvkey.webp" group-title="KÊNH HTV",HTV4
 https://1011154949.vnns.net/CDN-FPT/HTV4-SD-ABR/playlist.m3u8
 #EXTINF:-1 tvg-id="htv5" group-title="KÊNH HTV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c3/HTV5_Bchannel.png", HTV5 - B Channel
